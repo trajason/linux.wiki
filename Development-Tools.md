@@ -1,8 +1,11 @@
 * Ubuntu 16.04 LTS - https://www.ubuntu.com/
   * GNU Tools - 
+* sakura - https://launchpad.net/sakura
+* bash
 * vscode - https://code.visualstudio.com/
   * plugins: vim
-* sakura - https://launchpad.net/sakura
+* git
+* vim
 * ssh
 * gnu make
 * golang - https://golang.org/
